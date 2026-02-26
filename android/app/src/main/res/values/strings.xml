@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AgroFlow</string>
+    <string name="title_activity_main">AgroFlow</string>
+    <string name="package_name">com.agroflow.app</string>
+    <string name="custom_url_scheme">com.agroflow.app</string>
+</resources>

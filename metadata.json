@@ -1,0 +1,9 @@
+{
+  "name": "AgroFlow - Smart Water Budgeting",
+  "description": "A comprehensive sensor-based water management platform for farmers, featuring a TRUE Pathway Stream Engine for real-time irrigation decisions, AI-driven insights, and a voice-activated agricultural assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
